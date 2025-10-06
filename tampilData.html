@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tampil Data</title>
+  <link href="vendor/twbs/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="row">
+      <div class="col-md-12 header" id="site-header">
+        <header>
+          <h1 class="title-site">Belajar Bootstrap</h1>
+          <p class="description">Belajar Membuat Template Website Dengan Bootstrap</p>
+        </header>
+        <nav class="menus">
+          <ul>
+             <li><a href="index.html">Home</a></li>
+            <li><a href="form.html">About us</a></li>
+            <li><a href="tampilData.html">Portofolio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Konten -->
+    <div class="row">
+      <!-- Kolom utama -->
+      <div class="col-md-8 articles">
+        <button type="button" class="btn btn-primary mb-3 mt-3">Tambah Data</button>
+        <table class="table table-striped">
+          <thead>
+            <tr>
+              <th>Nama Belakang</th>
+              <th>Nama Email</th>
+              <th>Jurusan</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Andi Purnomo</td>
+              <td>andy@umm.ac.id</td>
+              <td>Teknik Informatika</td>
+              <td>
+                <button type="button" class="btn btn-info btn-sm">Edit</button>
+                <button type="button" class="btn btn-success btn-sm">Detail</button>
+                <button type="button" class="btn btn-danger btn-sm">Hapus</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Bagus Wardana</td>
+              <td>bagus@umm.ac.id</td>
+              <td>Teknik Informatika</td>
+              <td>
+                <button type="button" class="btn btn-info btn-sm">Edit</button>
+                <button type="button" class="btn btn-success btn-sm">Detail</button>
+                <button type="button" class="btn btn-danger btn-sm">Hapus</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Mabadi'ul Hasan</td>
+              <td>hasan@umm.ac.id</td>
+              <td>Teknik Informatika</td>
+              <td>
+                <button type="button" class="btn btn-info btn-sm">Edit</button>
+                <button type="button" class="btn btn-success btn-sm">Detail</button>
+                <button type="button" class="btn btn-danger btn-sm">Hapus</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-md-4 sidebar">
+        <aside class="widgets">
+          <h3 class="widget-title">Menu</h3>
+          <ul>
+            <li><a href="#">Olahraga</a></li>
+            <li><a href="#">Politik</a></li>
+            <li><a href="#">Hiburan</a></li>
+            <li><a href="#">Games</a></li>
+            <li><a href="#">Sepakbola</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="row">
+      <div class="col-md-12 footer" id="site-footer">
+        <footer class="copyright text-center">
+          <p>© 2025 fatimatus101.github.io</p>
+        </footer>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
